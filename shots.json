@@ -1,0 +1,6 @@
+[
+  { "file": "1-pregled.jpg", "path": "#/", "viewport": { "width": 1280, "height": 800 } },
+  { "file": "2-budzeti.jpg", "path": "#/budgets", "viewport": { "width": 1280, "height": 800 } },
+  { "file": "3-transakcije.jpg", "path": "#/transactions", "viewport": { "width": 1280, "height": 800 } },
+  { "file": "4-pregled-telefon.jpg", "path": "#/", "viewport": { "width": 390, "height": 844 } }
+]
